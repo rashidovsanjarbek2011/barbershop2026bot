@@ -24,6 +24,19 @@
       "price": 30000,
       "status": "active",
       "reminded": false
+    },
+    {
+      "id": 2,
+      "userId": 1230784844,
+      "service": "beard",
+      "masterId": 1,
+      "date": "2026-12-04",
+      "time": "13:00",
+      "masterName": "MAX",
+      "workplace": "BARBERSHOP",
+      "price": 30000,
+      "status": "active",
+      "reminded": false
     }
   ],
   "daysOff": {},
@@ -56,6 +69,6 @@
       "registered": true
     }
   ],
-  "nextId": 2,
+  "nextId": 3,
   "nextMasterId": 2
 }
