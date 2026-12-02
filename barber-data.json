@@ -1,74 +1,17 @@
 {
   "users": {
     "1230784844": {
-      "lang": "uz",
-      "name": "С.С",
-      "phone": "998994068909"
+      "lang": "uz"
     },
     "5638558194": {
       "lang": "uz",
-      "name": "Sanjar",
+      "name": "Sanjarbek",
       "phone": "+998770118911"
     }
   },
-  "bookings": [
-    {
-      "id": 1,
-      "userId": 5638558194,
-      "service": "beard",
-      "masterId": 1,
-      "date": "2026-12-05",
-      "time": "16:00",
-      "masterName": "MAX",
-      "workplace": "BARBERSHOP",
-      "price": 30000,
-      "status": "active",
-      "reminded": false
-    },
-    {
-      "id": 2,
-      "userId": 1230784844,
-      "service": "beard",
-      "masterId": 1,
-      "date": "2026-12-04",
-      "time": "13:00",
-      "masterName": "MAX",
-      "workplace": "BARBERSHOP",
-      "price": 30000,
-      "status": "active",
-      "reminded": false
-    }
-  ],
+  "bookings": [],
   "daysOff": {},
-  "masters": [
-    {
-      "id": 1,
-      "name": "MAX",
-      "workplace": "BARBERSHOP",
-      "tgId": 5638558194,
-      "location": "YER",
-      "prices": {
-        "haircut": 20000,
-        "beard": 30000,
-        "combo": 23000,
-        "kids": 56000,
-        "styling": 90000
-      },
-      "workDays": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "dayOff": [
-        0
-      ],
-      "approved": true,
-      "registered": true
-    }
-  ],
-  "nextId": 3,
-  "nextMasterId": 2
+  "masters": [],
+  "nextId": 1,
+  "nextMasterId": 1
 }
